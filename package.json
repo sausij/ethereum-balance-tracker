@@ -1,0 +1,22 @@
+{
+  "name": "ethereum-balance-tracker",
+  "version": "1.0.0",
+  "description": "ingestion of fungible deltas",
+  "main": "src/app.ts",
+  "author": "sausij",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "ethers": "^5.7.1",
+    "fs": "^0.0.1-security",
+    "typescript": "^4.8.4"
+  },
+  "scripts": {
+    "dev": "nodemon --watch './**/*.ts' --exec 'ts-node' src/app.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^18.8.5",
+    "nodemon": "^2.0.20",
+    "ts-node": "^10.9.1"
+  }
+}
